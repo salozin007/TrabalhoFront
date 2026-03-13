@@ -1,76 +1,112 @@
-body{
+body {
     font-family: Arial;
-    margin:0;
-    background-color:#f4f4f4;
+    margin: 0;
+    background-color: #f4f4f4;
 }
 
 /* MENU */
 
-header{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:15px 40px;
-    background:#000000;
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #000000;
 }
 
-.logo{
-    height:70px;
+.logo {
+    height: 70px;
 }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    margin-left:20px;
-    font-size:18px;
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
 }
 
 /* BANNER */
 
-.banner{
-    text-align:center;
-    padding:60px;
-    background:#1e90ff;
+.banner {
+    text-align: center;
+    padding: 60px;
+    background: #1e90ff;
+    color: white;
 }
 
-.banner button{
-    padding:10px 20px;
-    border:none;
-    border-radius:10px;
-    background:#000000;
-    color:white;
-    cursor:pointer;
+.banner button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #000000;
+    color: white;
+    cursor: pointer;
 }
 
 /* PLANOS */
 
-.planos{
-    display:flex;
-    justify-content:center;
-    margin:40px;
+.planos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 40px;
 }
 
-.plano{
-    background:white;
-    padding:20px;
-    margin:10px;
-    width:200px;
-    text-align:center;
-    border-radius:10px;
+.plano {
+    background: white;
+    padding: 20px;
+    margin: 10px;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
 }
 
-.plano button{
-    background:#1e90ff;
-    border:none;
-    padding:10px 20px;
-    border-radius:10px;
-    cursor:pointer;
+.plano button {
+    background: #1e90ff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
 }
 
+/* FOOTER */
 
-footer{
-    text-align:center;
-    background:#000000;
-    color:white;
-    padding:15px;
+footer {
+    text-align: center;
+    background: #000000;
+    color: white;
+    padding: 15px;
+}
+
+/* RESPONSIVO */
+
+@media (max-width:768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .banner {
+        padding: 40px 20px;
+    }
+
+    .planos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .plano {
+        width: 90%;
+    }
+
 }
